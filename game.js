@@ -4071,7 +4071,7 @@ e.hp=Math.max(1,Math.round(e.hp*f));e.max=e.hp;
 if(w>=15&&e.bossKind!=='hive'){var es=Math.min(3,1+Math.floor((w-15)/6)),pool=newEnemyPool(w);
 if(pool.length)for(var q=0;q<es;q++)spawnNewEnemy(pick(pool),
 clamp(e.x+rand(-80,80),AR.x+EDGE,AR.x+AR.w-EDGE),
-clamp(e.y+rand(50,100),AR.y+EDGE,AR.y+AR.h-EDGE))}}}
+clamp(e.y+rand(50,100),AR.y+EDGE,AR.y+AR.h-EDGE))}}}}
 var _upd=update;
 update=function(dt){_upd(dt);
 if(G.state!=='play'){if(G.pierce.length)G.pierce=[];if(G.atoms.length)G.atoms=[];clearFlame();return}
